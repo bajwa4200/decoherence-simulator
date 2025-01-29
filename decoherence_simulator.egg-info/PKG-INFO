@@ -1,0 +1,25 @@
+Metadata-Version: 2.4
+Name: decoherence-simulator
+Version: 0.1.0
+Summary: T1 amplitude and T2 dephasing decay on a qubit density matrix
+Author: Contributors
+License: MIT
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: numpy>=1.24
+Provides-Extra: dev
+Requires-Dist: pytest>=7.4; extra == "dev"
+Requires-Dist: pytest-cov>=4.1; extra == "dev"
+Dynamic: license-file
+
+# Decoherence Simulator
+
+Applies exponential T1/T2 decay to a single-qubit density matrix over time steps.
+
+## Quick start
+
+```bash
+pip install -e ".[dev]"
+pytest
+```
