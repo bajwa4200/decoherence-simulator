@@ -1,0 +1,11 @@
+LICENSE
+README.md
+pyproject.toml
+decoherence/__init__.py
+decoherence/core.py
+decoherence_simulator.egg-info/PKG-INFO
+decoherence_simulator.egg-info/SOURCES.txt
+decoherence_simulator.egg-info/dependency_links.txt
+decoherence_simulator.egg-info/requires.txt
+decoherence_simulator.egg-info/top_level.txt
+tests/test_decoherence.py
